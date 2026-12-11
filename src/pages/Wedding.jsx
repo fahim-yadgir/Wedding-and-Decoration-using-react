@@ -2112,7 +2112,7 @@ ${requirements}
                   name="phone"
                   type="tel"
                   required
-                  placeholder="Enter your phone number"
+                  placeholder="Enter your phone number / Landline number"
                   maxLength={10}
                   inputMode="numeric"
                   pattern="[0-9]{10}"

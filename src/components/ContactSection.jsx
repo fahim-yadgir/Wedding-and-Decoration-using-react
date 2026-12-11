@@ -619,7 +619,7 @@ function ContactSection({ type = "wedding" }) {
 
               <input
                 type="tel"
-                placeholder="Phone Number"
+                placeholder="Phone Number / Landline number"
                 required
                 className="
                   w-full

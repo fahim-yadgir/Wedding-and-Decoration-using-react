@@ -1993,7 +1993,7 @@ ${requirements}
 
               <div>
                 <label className="mb-2 block text-sm text-[#E8CBD5]">
-                  Phone Number
+                  Phone Number / Landline number
                 </label>
 
                 <input
